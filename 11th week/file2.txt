@@ -1,0 +1,4 @@
+Line 1: Same
+Line 2: Different in file 2
+Line 3: Same
+Line 5: Only in file 2

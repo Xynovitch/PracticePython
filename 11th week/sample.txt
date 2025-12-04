@@ -1,0 +1,20 @@
+total 744
+drwx------@ 19 seungjinkim  staff    608 Nov 21 17:14 .
+drwxr-xr-x  17 seungjinkim  staff    544 Nov 21 15:37 ..
+-rw-rw-rw-@  1 seungjinkim  staff  23949 Nov 21 00:26 file_operations_quiz.ipynb
+-rw-r--r--   1 seungjinkim  staff   1360 Nov 21 16:59 file.txt
+-rw-rw-rw-@  1 seungjinkim  staff  34323 Nov 21 00:26 python_assert_documentation.md
+-rw-rw-rw-@  1 seungjinkim  staff  49579 Nov 21 00:26 python_context_managers_documentation.md
+-rw-rw-rw-@  1 seungjinkim  staff  18772 Nov 21 00:29 python_error_handling_documentation.md
+-rw-rw-rw-@  1 seungjinkim  staff  45306 Nov 21 00:29 python_error_handling_examples.ipynb
+-rw-rw-rw-@  1 seungjinkim  staff  29868 Nov 21 01:09 python_exception_handling_quiz.ipynb
+-rw-rw-rw-@  1 seungjinkim  staff  43722 Nov 21 00:26 python_file_operations_merged.ipynb
+-rw-rw-rw-@  1 seungjinkim  staff  26750 Nov 21 00:26 python_file_operations_merged.md
+-rw-rw-rw-@  1 seungjinkim  staff  23832 Nov 21 10:59 python_oop_fundamentals_quiz.ipynb
+-rw-rw-rw-@  1 seungjinkim  staff  30414 Nov 21 01:26 python_oop_introductory.ipynb
+-rw-rw-rw-@  1 seungjinkim  staff  15480 Nov 21 01:26 python_oop_introductory.md
+-rw-r--r--   1 seungjinkim  staff      0 Nov 21 17:15 sample.txt
+-rw-r--r--   1 seungjinkim  staff      0 Nov 21 17:14 Some contents here
+-rw-r--r--   1 seungjinkim  staff     24 Nov 21 16:12 test_context.txt
+-rw-r--r--   1 seungjinkim  staff     13 Nov 21 16:07 test_file.txt
+-rw-r--r--   1 seungjinkim  staff     13 Nov 21 16:37 test_quiz.txt

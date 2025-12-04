@@ -1,0 +1,5 @@
+Python is a great programming language. 
+Python is easy to learn and Python is powerful.
+Many developers love Python because Python is versatile.
+Python can be used for web development, data science, and more.
+Learning Python is a great investment in your programming career.
